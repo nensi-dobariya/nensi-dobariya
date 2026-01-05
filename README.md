@@ -14,6 +14,13 @@ This dashboard helps identify top-performing products, category-wise sales distr
 🔗 **Project Link:**  
 [https://github.com/USERNAME/shiv-ecommerce-dashboard-powerbi](https://github.com/nensi-dobariya/shiv-ecommerce-dashboard-powerbi)
 ----------------------------------------------------------------------------------------------------------------------------------------------
+📱 **Smartphone Usage Analysis (Python Project)**  
+Analyzed 365 days of smartphone usage data using Python to identify screen time patterns and usage trends.  
+Tools used: Python, Pandas, NumPy, Matplotlib.  
+🔗 Project Link: https://github.com/nensi-dobariya/smartphone-usage-data-analysis
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## 🏅 Certificates
 
 🎓 **Data Visualization with Python – IBM Cognitive Class**  
