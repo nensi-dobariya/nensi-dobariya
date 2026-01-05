@@ -12,5 +12,5 @@ This dashboard helps identify top-performing products, category-wise sales distr
 </p>
 
 🔗 **Project Link:**  
-https://github.com/USERNAME/shiv-ecommerce-dashboard-powerbi
+[https://github.com/USERNAME/shiv-ecommerce-dashboard-powerbi](https://github.com/nensi-dobariya/shiv-ecommerce-dashboard-powerbi)
 
