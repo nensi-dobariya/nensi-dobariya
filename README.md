@@ -13,4 +13,12 @@ This dashboard helps identify top-performing products, category-wise sales distr
 
 🔗 **Project Link:**  
 [https://github.com/USERNAME/shiv-ecommerce-dashboard-powerbi](https://github.com/nensi-dobariya/shiv-ecommerce-dashboard-powerbi)
+----------------------------------------------------------------------------------------------------------------------------------------------
+## 🏅 Certificates
+
+🎓 **Data Visualization with Python – IBM Cognitive Class**  
+Hands-on certification focused on data visualization techniques using Python libraries like Matplotlib and Seaborn to communicate insights effectively.
+
+🔗 **View all my certificates:**  
+(https://github.com/nensi-dobariya/Certificate/blob/main/IBM%20%20Certificate.pdf)
 
