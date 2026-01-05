@@ -1,6 +1,37 @@
 # nensi-dobariya
 👋 Hi, I’m Nensi Dobariya. Aspiring Data Analyst skilled in Python, SQL, Excel, Power BI, and data visualization. This repository showcases my projects, skills, and learning journey.
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## 💡 About Me
+
+Aspiring Data Analyst with hands-on experience in data cleaning, exploratory data analysis, and data visualization.  
+I enjoy transforming raw datasets into meaningful insights and building dashboards that support business decisions.
+
+- 📊 Skilled in analyzing data using Python, SQL, and Excel  
+- 📈 Passionate about data visualization and analytical storytelling  
+- 🧠 Currently enhancing skills in Power BI, statistics, and data-driven reporting  
+- 🔍 Interested in business analytics, dashboard development, and insights generation  
+- 📬 Reach me at: nenudobariya2912@gmail.com
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## 🛠 Data Analyst Skills
+
+- 📈 Data Analysis: Data Cleaning, Data Transformation, Exploratory Data Analysis (EDA)
+- 🧮 Programming: Python (Pandas, NumPy)
+- 📊 Data Visualization: Power BI, Matplotlib, Seaborn
+- 🗄 Databases: SQL (MySQL, PostgreSQL)
+- 🔧 Tools: Jupyter Notebook, GitHub
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+## 🚀 Currently Learning
+
+- 📊 Advanced Data Visualization & Dashboard Design (Power BI)
+- 🧹 Data Cleaning & Preparation Techniques
+- 📈 Exploratory Data Analysis (EDA)
+- 🧮 Statistics for Data Analysis
+- 🧠 Storytelling with Data
+- 🐍 Python for Data Analysis (Pandas, NumPy)
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## 📊 Power BI Projects
 
 ⭐ **Shiv E-Commerce Power BI Dashboard**
