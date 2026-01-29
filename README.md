@@ -63,3 +63,20 @@ Hands-on certification focused on data visualization techniques using Python lib
 🔗 **View all my certificates:**  
 (https://github.com/nensi-dobariya/Certificate/blob/main/IBM%20%20Certificate.pdf)
 
+------------------------------------------------------------------------------------------------------------------------------------------------
+# 🏠 House Price Prediction Web App
+
+This project is a **Machine Learning based House Price Prediction application** developed using **Python and Streamlit**.  
+It allows users to enter house details and get an estimated house price instantly through an interactive web interface.
+
+The application is deployed live on **Hugging Face Spaces**.
+
+---
+
+## 🌐 Live Demo
+
+👉 **Click here to use the app:**  
+https://huggingface.co/spaces/nensi-dobariya/house-price-prediction
+
+---
+
